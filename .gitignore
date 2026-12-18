@@ -1,0 +1,17 @@
+﻿# Código-fonte original clonado separadamente
+regg-source/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+*.old
+
+# Segredos e variáveis locais
+.env
+.env.*
+!.env.example
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store
