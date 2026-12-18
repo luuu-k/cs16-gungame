@@ -1,0 +1,5 @@
+docker run -d \
+  --name cs16-gungame \
+  -p 27017:27017/udp \
+  -p 27017:27017/tcp \
+  luuk7/cs16-gungame:1.0
